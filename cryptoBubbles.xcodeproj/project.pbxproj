@@ -30,19 +30,19 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		7BD9812B2EB70F9000E10D51 /* cryptoBubbles */ = {
+		7BD981532EB7145500E10D51 /* modules */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = cryptoBubbles;
+			path = modules;
 			sourceTree = "<group>";
 		};
-		7BD981392EB70F9200E10D51 /* cryptoBubblesTests */ = {
+		7BD9815E2EB714F500E10D51 /* app */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = cryptoBubblesTests;
+			path = app;
 			sourceTree = "<group>";
 		};
-		7BD981432EB70F9200E10D51 /* cryptoBubblesUITests */ = {
+		7BD9815F2EB7152800E10D51 /* resourses */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = cryptoBubblesUITests;
+			path = resourses;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,9 +75,9 @@
 		7BD981202EB70F9000E10D51 = {
 			isa = PBXGroup;
 			children = (
-				7BD9812B2EB70F9000E10D51 /* cryptoBubbles */,
-				7BD981392EB70F9200E10D51 /* cryptoBubblesTests */,
-				7BD981432EB70F9200E10D51 /* cryptoBubblesUITests */,
+				7BD9815F2EB7152800E10D51 /* resourses */,
+				7BD9815E2EB714F500E10D51 /* app */,
+				7BD981532EB7145500E10D51 /* modules */,
 				7BD9812A2EB70F9000E10D51 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -108,7 +108,9 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				7BD9812B2EB70F9000E10D51 /* cryptoBubbles */,
+				7BD981532EB7145500E10D51 /* modules */,
+				7BD9815E2EB714F500E10D51 /* app */,
+				7BD9815F2EB7152800E10D51 /* resourses */,
 			);
 			name = cryptoBubbles;
 			packageProductDependencies = (
@@ -130,9 +132,6 @@
 			dependencies = (
 				7BD981382EB70F9200E10D51 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				7BD981392EB70F9200E10D51 /* cryptoBubblesTests */,
-			);
 			name = cryptoBubblesTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +151,6 @@
 			);
 			dependencies = (
 				7BD981422EB70F9200E10D51 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				7BD981432EB70F9200E10D51 /* cryptoBubblesUITests */,
 			);
 			name = cryptoBubblesUITests;
 			packageProductDependencies = (
